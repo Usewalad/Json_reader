@@ -1,0 +1,36 @@
+{
+  "customer":[
+    {
+      "name": "Usevalad",   
+      "last_name": "Chyhir",
+      "email": "v.chigir@gmail.com",
+      "phone": "+48 1111111111"
+    }
+    ],
+  "products": [
+    {
+      "code": "1",
+      "title": "Kawa Espresso",
+      "quantity": 2,
+      "unit_of_measure": "opak."
+    },
+    {
+      "code": "2",
+      "title": "Mleko owsiane",
+      "quantity": 6,
+      "unit_of_measure": "but."
+    },
+    {
+      "code": "3",
+      "title": "Chleb żytni",
+      "quantity": 3,
+      "unit_of_measure": "szt."
+    },
+    {
+      "code": "4",
+      "title": "Pomarańcza",
+      "quantity": 2,
+      "unit_of_measure": "kg"
+    }
+  ]
+}

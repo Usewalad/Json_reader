@@ -1,0 +1,18 @@
+{
+  "customer": [
+    {
+      "name": "Ivan",
+      "last_name": "Ivanov",
+      "email": "ivanov@example.com",
+      "phone": "+48123456789"
+    }
+  ],
+  "products": [
+    {
+      "code": "LAPTOP-001",
+      "title": "Laptop ABC",
+      "quantity": 1,
+      "unit_of_measure": "pcs"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+name: my-app
+
+services:
+  my-app:
+    image: my-app:1
+    container_name: my-app
+    environment:
+      - ORDER_DIRECTORY=/app/orders
+    volumes:
+      - ./src/orders:/app/orders
