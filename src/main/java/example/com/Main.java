@@ -87,7 +87,7 @@ public class Main {
     /**
      * Generates a unique ID using customer and product data
      */
-    private static String generateComplexId(OrderList order) {
+    static String generateComplexId(OrderList order) {
         StringBuilder sb = new StringBuilder();
 
         // Use customer data

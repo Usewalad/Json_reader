@@ -1,0 +1,52 @@
+# Definicja domyślnego obrazu bazowego
+image: maven:3.9-eclipse-temurin-17 # Proszę wybrać odpowiednie JDK
+
+# Definicja etapów
+stages:
+  - build
+  - test
+  - deploy
+
+# Konfiguracja cache
+# Przechowuje pobrane zależności Mavena, przyspieszając kolejne uruchomienia
+cache:
+  paths:
+    - .m2/repository
+
+variables:
+  MAVEN_OPTS: "-Dmaven.repo.local=$CI_PROJECT_DIR/.m2/repository"
+
+# Kompilacja
+build_job:
+  tags:
+    - runner
+  stage: build # Przypisanie do etapu 'build'
+  script:
+    - "mvn compile"
+
+# Uruchamianie testów jednostkowych
+test_job:
+  tags:
+    - runner
+  stage: test # Przypisanie do etapu 'test'
+  script:
+    - "mvn test"
+
+# Budowanie obrazu Docker
+deploy_job:
+  rules:
+    - if: $CI_COMMIT_TAG # Krok wykona się tylko wtedy gdy zmiany zostały oznaczone tagiem
+  image: docker:28.4.0 # Do zbudowania obrazu Docker potrzebujemy środowiska z Docker'em
+  tags:
+    - runner
+  stage: deploy # Przypisanie do etapu 'deploy'
+  variables:
+    DOCKER_TLS_CERTDIR: ""
+  services:
+    - name: docker:28.4.0-dind
+      alias: docker
+      command:
+        - "--insecure-registry=host.docker.internal:5000" # Definiowanie niechronionego rejestru
+  script: # Możemy definiować kilka komend, które wykonają się po kolei
+    - "docker build -t my-app:1.0.0 ."
+    - "docker tag my-app:1.0.0 host.docker.internal:5001/my-app:1.0.0"

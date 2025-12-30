@@ -47,3 +47,22 @@ services:
     volumes:
       - "./config:/etc/gitlab"
       - "./data:/var/opt/gitlab"
+
+
+  registry:
+    image: registry:2
+    container_name: registry
+    ports:
+      - "5001:5000" # Внешний порт 5001, внутренний 5000
+    volumes:
+      - ./data:/var/lib/registry
+
+
+  gitlab-runner:
+    image: "gitlab/gitlab-runner:alpine3.21"
+    container_name: "gitlab-runner"
+    volumes:
+      - "./config:/etc/gitlab-runner"
+      - "/var/run/docker.sock:/var/run/docker.sock"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"

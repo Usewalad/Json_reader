@@ -2,7 +2,6 @@
 -J-Duser.country=
 @options
 @packages
---no-fonts
 -classpath
 '/Users/vsevolodchyhir/.m2/repository/org/apache/commons/commons-configuration2/2.12.0/commons-configuration2-2.12.0.jar:/Users/vsevolodchyhir/.m2/repository/org/apache/commons/commons-lang3/3.17.0/commons-lang3-3.17.0.jar:/Users/vsevolodchyhir/.m2/repository/org/apache/commons/commons-text/1.13.1/commons-text-1.13.1.jar:/Users/vsevolodchyhir/.m2/repository/commons-logging/commons-logging/1.3.5/commons-logging-1.3.5.jar:/Users/vsevolodchyhir/.m2/repository/commons-beanutils/commons-beanutils/1.11.0/commons-beanutils-1.11.0.jar:/Users/vsevolodchyhir/.m2/repository/commons-collections/commons-collections/3.2.2/commons-collections-3.2.2.jar:/Users/vsevolodchyhir/.m2/repository/com/fasterxml/jackson/core/jackson-databind/2.20.0/jackson-databind-2.20.0.jar:/Users/vsevolodchyhir/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.20/jackson-annotations-2.20.jar:/Users/vsevolodchyhir/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.20.0/jackson-core-2.20.0.jar'
 -encoding
@@ -12,7 +11,6 @@
 '17'
 -sourcepath
 '/Users/vsevolodchyhir/Documents/I_hate_gitlab/src/main/java:/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/generated-sources/annotations'
--Xdoclint:none
 -author
 -bottom
 'Copyright &#169; 2025. All rights reserved.'
@@ -39,17 +37,17 @@ example.com
 /Users/vsevolodchyhir/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.20/jackson-annotations-2.20.jar = 1756421461000
 /Users/vsevolodchyhir/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.20.0/jackson-core-2.20.0.jar = 1756421750000
 /Users/vsevolodchyhir/Documents/I_hate_gitlab/src/main/java = 1767009775621
-/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/generated-sources/annotations = 1767012123701
-/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/tag-search-index.js = 1767012125881
-/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/overview-tree.html = 1767012125876
-/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/module-search-index.js = 1767012125881
-/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/index.html = 1767012125886
-/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/package-search-index.js = 1767012125881
-/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/index-all.html = 1767012125885
-/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/allpackages-index.html = 1767012125880
-/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/member-search-index.js = 1767012125881
-/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/help-doc.html = 1767012125887
-/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/element-list = 1767012125860
-/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/search.html = 1767012125886
-/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/allclasses-index.html = 1767012125880
-/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/type-search-index.js = 1767012125881
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/generated-sources/annotations = 1767099102913
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/tag-search-index.js = 1767099104074
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/overview-tree.html = 1767099104065
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/module-search-index.js = 1767099104073
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/index.html = 1767099104079
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/package-search-index.js = 1767099104073
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/index-all.html = 1767099104077
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/allpackages-index.html = 1767099104072
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/member-search-index.js = 1767099104073
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/help-doc.html = 1767099104080
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/element-list = 1767099104052
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/search.html = 1767099104078
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/allclasses-index.html = 1767099104072
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/type-search-index.js = 1767099104073
