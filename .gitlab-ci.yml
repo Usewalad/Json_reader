@@ -18,16 +18,12 @@ variables:
 
 # Kompilacja
 build_job:
-  tags:
-    - runner
   stage: build # Przypisanie do etapu 'build'
   script:
     - "mvn compile"
 
 # Uruchamianie testów jednostkowych
 test_job:
-  tags:
-    - runner
   stage: test # Przypisanie do etapu 'test'
   script:
     - "mvn test"
@@ -37,8 +33,6 @@ deploy_job:
   rules:
     - if: $CI_COMMIT_TAG # Krok wykona się tylko wtedy gdy zmiany zostały oznaczone tagiem
   image: docker:28.4.0 # Do zbudowania obrazu Docker potrzebujemy środowiska z Docker'em
-  tags:
-    - runner
   stage: deploy # Przypisanie do etapu 'deploy'
   variables:
     DOCKER_TLS_CERTDIR: ""
@@ -46,7 +40,7 @@ deploy_job:
     - name: docker:28.4.0-dind
       alias: docker
       command:
-        - "--insecure-registry=host.docker.internal:5000" # Definiowanie niechronionego rejestru
+        - "--insecure-registry=host.docker.internal:5001" # Definiowanie niechronionego rejestru
   script: # Możemy definiować kilka komend, które wykonają się po kolei
     - "docker build -t my-app:1.0.0 ."
     - "docker tag my-app:1.0.0 host.docker.internal:5001/my-app:1.0.0"
