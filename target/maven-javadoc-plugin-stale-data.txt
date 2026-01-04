@@ -37,6 +37,7 @@ example.com
 /Users/vsevolodchyhir/.m2/repository/com/fasterxml/jackson/core/jackson-annotations/2.20/jackson-annotations-2.20.jar = 1756421461000
 /Users/vsevolodchyhir/.m2/repository/com/fasterxml/jackson/core/jackson-core/2.20.0/jackson-core-2.20.0.jar = 1756421750000
 /Users/vsevolodchyhir/Documents/I_hate_gitlab/src/main/java = 1767009775621
+<<<<<<< HEAD
 /Users/vsevolodchyhir/Documents/I_hate_gitlab/target/generated-sources/annotations = 1767534258869
 /Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/tag-search-index.js = 1767534260029
 /Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/overview-tree.html = 1767534260021
@@ -51,3 +52,19 @@ example.com
 /Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/search.html = 1767534260034
 /Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/allclasses-index.html = 1767534260027
 /Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/type-search-index.js = 1767534260028
+=======
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/generated-sources/annotations = 1767040096047
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/tag-search-index.js = 1767040098115
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/overview-tree.html = 1767040098110
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/module-search-index.js = 1767040098114
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/index.html = 1767040098120
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/package-search-index.js = 1767040098114
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/index-all.html = 1767040098119
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/allpackages-index.html = 1767040098114
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/member-search-index.js = 1767040098115
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/help-doc.html = 1767040098121
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/element-list = 1767040098096
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/search.html = 1767040098120
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/allclasses-index.html = 1767040098113
+/Users/vsevolodchyhir/Documents/I_hate_gitlab/target/reports/apidocs/apidocs/type-search-index.js = 1767040098114
+>>>>>>> test/order-number-generation

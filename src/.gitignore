@@ -39,3 +39,11 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+# GitLab & Docker local data (CRITICAL)
+data/
+config/
+
+# Standard build artifacts
+target/
+*.log

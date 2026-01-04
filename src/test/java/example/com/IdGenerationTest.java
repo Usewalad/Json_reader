@@ -11,6 +11,10 @@ class IdGenerationTest {
     void shouldGenerateConsistentId() {
         Fixture fixture = new Fixture();
         OrderList order = fixture.create(OrderList.class);
+<<<<<<< HEAD
+=======
+
+>>>>>>> test/order-number-generation
          String id = Main.generateComplexId(order);
          assertNotNull(id);
          assertTrue(id.startsWith("ORD-"));
