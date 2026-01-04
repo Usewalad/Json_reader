@@ -4,4 +4,4 @@ WORKDIR /app
 COPY pom.xml .
 COPY src ./src
 RUN mvn clean package
-CMD["java", "-jar", "app.jar"]
+CMD ["java", "-jar", "app.jar"]
