@@ -66,3 +66,10 @@ services:
       - "/var/run/docker.sock:/var/run/docker.sock"
     extra_hosts:
       - "host.docker.internal:host-gateway"
+
+  mailpit:
+    image: axllent/mailpit:v1.27
+    container_name: mailpit
+    ports:
+      - "1025:1025"
+      - "8025:8025"

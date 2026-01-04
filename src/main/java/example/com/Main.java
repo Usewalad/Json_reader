@@ -15,6 +15,17 @@ import java.util.stream.Stream;
 
 public class Main {
     public static void main(String[] args) {
+
+        String version = Main.class.getPackage().getImplementationVersion();
+        if (version == null) {
+            version = "1.0.0-SNAPSHOT"; // Fallback для локального запуска
+        }
+
+        System.out.println("===========================================");
+        System.out.println("Aplikacja do zamowien, wersja: " + version);
+        System.out.println("===========================================");
+
+
         ObjectMapper mapper = new ObjectMapper();
         Configurations configs = new Configurations();
         String ordersDirectoryPath = null;
@@ -83,19 +94,9 @@ public class Main {
             e.printStackTrace();
         }
 
-        String version = Main.class.getPackage().getImplementationVersion();
-        if (version == null) {
-            version = "1.0.0-SNAPSHOT"; // Fallback для локального запуска
-        }
-
-        System.out.println("===========================================");
-        System.out.println("Aplikacja do zamowien, wersja: " + version);
-        System.out.println("===========================================");
     }
 
-    /**
-     * Generates a unique ID using customer and product data
-     */
+
     static String generateComplexId(OrderList order) {
         StringBuilder sb = new StringBuilder();
 
