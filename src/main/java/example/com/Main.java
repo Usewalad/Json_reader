@@ -82,6 +82,15 @@ public class Main {
         } catch (IOException e) {
             e.printStackTrace();
         }
+
+        String version = Main.class.getPackage().getImplementationVersion();
+        if (version == null) {
+            version = "1.0.0-SNAPSHOT"; // Fallback для локального запуска
+        }
+
+        System.out.println("===========================================");
+        System.out.println("Aplikacja do zamowien, wersja: " + version);
+        System.out.println("===========================================");
     }
 
     /**
