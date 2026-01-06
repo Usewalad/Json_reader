@@ -38,7 +38,7 @@ class OrderValidationTest {
         // Arrange
         OrderList order = fixture.create(OrderList.class);
         order.getCustomer().get(0).setName("Jan");
-        order.getCustomer().get(0).setLast_name("Kowalski");
+        order.getCustomer().get(0).setLast_name("Kowalska");
         order.getProducts().get(0).setUnits_of_measure("kilogram");
         order.getProducts().get(0).setQuantity(10);
 
