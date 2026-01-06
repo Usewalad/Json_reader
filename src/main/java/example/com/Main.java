@@ -96,15 +96,9 @@ public class Main {
 
     }
 
-<<<<<<< HEAD
 
-    static String generateComplexId(OrderList order) {
-=======
-    /**
-     * Generates a unique ID using customer and product data
-     */
+
     public static String generateComplexId(OrderList order) {
->>>>>>> test/order-number-generation
         StringBuilder sb = new StringBuilder();
 
         // Use customer data
