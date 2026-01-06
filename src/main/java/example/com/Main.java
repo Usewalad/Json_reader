@@ -88,6 +88,12 @@ public class Main {
 
                                 logger.info("Order processed successfully!");
                                 logger.info("Order ID: " + generatedId);
+                                order.getCustomer().forEach(c -> logger.info("Klient: {}", c.getAllData()));
+
+                                order.getProducts().forEach(m -> {
+                                    double randomPrice = Math.random() * 100; // Losowa cena
+                                    logger.info("Produkt: {}, Ilość: {}, Cena: {} zł", m.getCode(), m.getQuantity(), String.format("%.2f", randomPrice));
+                                });
                                 logger.info("-".repeat(20));
 
                             } catch (IOException e) {
