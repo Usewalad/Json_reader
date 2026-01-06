@@ -43,7 +43,7 @@ class OrderValidationTest {
         order.getProducts().get(0).setQuantity(10);
 
         // Ensure size is within 1-9
-        if(order.getProducts().size() > 9) {
+        if(order.getProducts().size() == 0) {
             order.setProducts(order.getProducts().subList(0, 1));
         }
 

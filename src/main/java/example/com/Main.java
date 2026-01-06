@@ -114,6 +114,6 @@ public class Main {
         }
 
         // Generate hash using the collected data and current time
-        return "ORD-" + Math.abs(Objects.hash(sb.toString(), System.nanoTime()));
+        return "ORD-" + Math.abs(Objects.hash(sb.toString(), System.nanoTime()))
     }
 }
