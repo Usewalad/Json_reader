@@ -4,6 +4,8 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import org.apache.commons.configuration2.Configuration;
 import org.apache.commons.configuration2.builder.fluent.Configurations;
 import org.apache.commons.configuration2.ex.ConfigurationException;
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 
 import java.io.File;
 import java.io.IOException;
@@ -14,6 +16,10 @@ import java.util.Objects;
 import java.util.stream.Stream;
 
 public class Main {
+
+    private static final Logger logger = LogManager.getLogger(Main.class);
+
+
     public static void main(String[] args) {
 
         String version = Main.class.getPackage().getImplementationVersion();
@@ -21,9 +27,9 @@ public class Main {
             version = "1.0.0-SNAPSHOT"; // Fallback для локального запуска
         }
 
-        System.out.println("===========================================");
-        System.out.println("Aplikacja do zamowien, wersja: " + version);
-        System.out.println("===========================================");
+        logger.info("=".repeat(20));
+        logger.info("Aplikacja do zamowien, wersja: " + version);
+        logger.info("=".repeat(20));
 
 
         ObjectMapper mapper = new ObjectMapper();
@@ -36,7 +42,7 @@ public class Main {
         if (envPath != null && !envPath.isEmpty()) {
             // Priority 1: Environment variable
             ordersDirectoryPath = envPath;
-            System.out.println("Using path from environment variable: " + ordersDirectoryPath);
+            logger.info("Using path from environment variable: " + ordersDirectoryPath);
         } else {
             // Priority 2: Properties file (fallback)
             try {
@@ -45,26 +51,26 @@ public class Main {
                 if (configFile.exists()) {
                     Configuration config = configs.properties(configFile);
                     ordersDirectoryPath = config.getString("order.directory");
-                    System.out.println("Using path from properties file: " + ordersDirectoryPath);
+                    logger.info("Using path from properties file: " + ordersDirectoryPath);
                 }
             } catch (ConfigurationException e) {
-                System.err.println("Error reading configuration file: " + e.getMessage());
+                logger.error("Error reading configuration file: " + e.getMessage());
             }
         }
 
         // Validate if we have any path to work with
         if (ordersDirectoryPath == null) {
-            System.err.println("Order directory path is not defined (check environment variable or properties file)!");
+            logger.info("Order directory path is not defined (check environment variable or properties file)!");
             return;
         }
 
         Path dirPath = Paths.get(ordersDirectoryPath);
-        System.out.println("Scanning directory: " + dirPath.toAbsolutePath());
+        logger.info("Scanning directory: " + dirPath.toAbsolutePath());
 
         try {
             // Task 4 (List 1): Check if directory exists
             if (!Files.exists(dirPath)) {
-                System.out.println("Directory does not exist: " + dirPath.toAbsolutePath());
+                logger.warn("Directory does not exist: " + dirPath.toAbsolutePath());
                 return;
             }
 
@@ -80,18 +86,18 @@ public class Main {
                                 // Generate and display unique Order ID
                                 String generatedId = generateComplexId(order);
 
-                                System.out.println("Order processed successfully!");
-                                System.out.println("Order ID: " + generatedId);
-                                System.out.println("-----------------------------------");
+                                logger.info("Order processed successfully!");
+                                logger.info("Order ID: " + generatedId);
+                                logger.info("-".repeat(20));
 
                             } catch (IOException e) {
-                                System.err.println("Error processing file: " + p.getFileName());
+                                logger.error("Error processing file: " + p.getFileName());
                                 e.printStackTrace();
                             }
                         });
             }
         } catch (IOException e) {
-            e.printStackTrace();
+            logger.error("Błąd: ", e);
         }
 
     }
